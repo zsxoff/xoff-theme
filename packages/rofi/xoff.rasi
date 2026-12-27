@@ -2,7 +2,7 @@
  * name:     xoff
  * author:   Konstantin Dobratulin (https://github.com/zsxoff)
  * license:  MIT
- * upstream: https://github.com/zsxoff/xoff-theme/blob/main/packages/rofi/xoff.conf
+ * upstream: https://github.com/zsxoff/xoff-theme/blob/main/packages/rofi/xoff.rasi
  * blurb:    Contrasting theme with a black background (WCAG AA / AAA).
  */
 
