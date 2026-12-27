@@ -22,6 +22,7 @@ Contrasting theme for the terminal with a black background (WCAG AA / AAA).
 | [Alacritty](https://github.com/alacritty/alacritty) | [packages/alacritty](packages/alacritty) |
 | [foot](https://codeberg.org/dnkl/foot)              | [packages/foot](packages/foot)           |
 | [kitty](https://github.com/kovidgoyal/kitty)        | [packages/kitty](packages/kitty)         |
+| [rofi](https://github.com/davatorium/rofi)          | [packages/rofi](packages/rofi)           |
 
 ## Examples
 
